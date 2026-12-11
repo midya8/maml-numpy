@@ -1,0 +1,12 @@
+[project]
+name = "maml-numpy"
+version = "0.1.0"
+description = "MAML from scratch in NumPy: hand-written second-order meta-gradients and adaptation experiments"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+license = { text = "MIT" }
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
